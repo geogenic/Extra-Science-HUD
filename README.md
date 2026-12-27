@@ -1,4 +1,4 @@
-### An alternate, customizable personality for EDDI aimed towards dedicated explorers and exobiologists in Elite: Dangerous.
+### An EDMC compatible HUD aimed towards dedicated explorers and exobiologists. HUD-based version of Extra Science for EDDI.
 <br/>
 
 # 🔗 [Latest Release](https://github.com/geogenic/EDDI-Extra-Science/releases/latest)
