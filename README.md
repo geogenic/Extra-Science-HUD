@@ -1,7 +1,7 @@
 ### An EDMC compatible HUD aimed towards dedicated explorers and exobiologists. HUD-based version of Extra Science for EDDI.
 <br/>
 
-# 🔗 [Latest Release](https://github.com/geogenic/EDDI-Extra-Science/releases/latest)
+# 🔗 [Latest Release](https://github.com/geogenic/Extra-Science-HUD/releases/latest)
 
 # ℹ️ Knowledge Base / Wiki Coming Soon
 
